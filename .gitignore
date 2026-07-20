@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.DS_Store
+.idea
+.venv
+data/
+mlartifacts/
+
+mlflow.db
